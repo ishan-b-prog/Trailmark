@@ -1,0 +1,59 @@
+#tm-tour {
+  position: fixed;
+  z-index: 99999;
+  box-sizing: border-box;
+  max-height: 96vh;
+  overflow: auto;
+  width: min(355px, 94vw);
+  padding: 22px;
+  background: #103f31;
+  color: white;
+  border-radius: 16px;
+  font:
+    14px/1.55 DM,
+    sans-serif;
+  box-shadow: 0 16px 52px #001a1660;
+}
+#tm-tour small {
+  font: 600 11px DM;
+  letter-spacing: 1.7px;
+  color: #c7ecaf;
+}
+#tm-tour h3 {
+  font:
+    26px Book,
+    Georgia;
+  color: white;
+  margin: 15px 0 6px;
+}
+#tm-tour p {
+  color: #eef9f0;
+  margin: 0 0 18px;
+}
+#tm-tour div {
+  display: flex;
+  gap: 6px;
+}
+#tm-tour button {
+  background: none;
+  color: inherit;
+  padding: 9px 13px;
+  border: 0;
+  cursor: pointer;
+  font: 600 14px DM;
+}
+#tm-tour #end-tour {
+  margin-right: auto;
+}
+#tm-tour #next-tour {
+  background: #dcf4bb;
+  color: #113528;
+  border-radius: 9px;
+}
+#tm-tour button:disabled {
+  opacity: 0.4;
+}
+.tm-spot {
+  outline: 3px solid #69b380 !important;
+  outline-offset: 4px;
+}
